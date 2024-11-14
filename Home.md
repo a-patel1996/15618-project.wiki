@@ -1,7 +1,7 @@
 # A Lightweight Lock-free Concurrent Binary Search Tree (BST)
 Apurva Patel (apurvapa), Harvey Ko (hungyuk)
 
-URL: https://github.com/a-patel1996/15618-project
+URL: https://github.com/a-patel1996/15618-project/wiki
 
 ## Summary:
 We are going to implement a lightweight lock-free concurrent BST for asynchronous shared memory systems and compare its performance to a lock based version.
